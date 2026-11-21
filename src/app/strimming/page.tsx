@@ -24,17 +24,21 @@ export default function PropertyServices() {
           <div className={styles.layout}>
             <div className={styles.videoParaLayout}>
               <div>
-                <h1>Land Clearance</h1>
+                <h1>Land Clearance & Overgrown Gardens</h1>
+                <h3>Garden clearance and rough strimming in Haute-Vienne, Creuse & Indre</h3>
                 <p>
-                  At Glenn The Handyman, I recognize that reclaiming overgrown and neglected gardens requires more than just routine maintenance. My rough strimming and garden reclamation services are designed to tackle the toughest and most overgrown areas, transforming them into usable and aesthetically pleasing spaces.
+                  Gardens and areas of land can quickly become overgrown when left unattended, particularly during the growing season. Thick grass, weeds, brambles and unwanted vegetation can make parts of a property difficult to access and increasingly difficult to maintain.
+                </p>
+                <p>
+                  I undertake garden clearance and rough strimming for properties that need attention, whether it's a small garden that has got out of hand, an overgrown area around a house, or a larger plot of land that needs cutting back. The work can be carried out as a one-off clearance or as part of ongoing maintenance to help keep things under control.
                 </p>
 
                 <h3>
-                  What is Rough Strimming?
+                  Rough Strimming
                 </h3>
 
                 <p>
-                  Rough strimming involves using a heavy-duty strimmer to cut through thick, overgrown grass, weeds, and other vegetation. This process is essential for clearing areas that have been left unmanaged for an extended period. Rough strimming is particularly effective in large gardens, fields, or any outdoor space that has become wild and unkempt.
+                  For areas that have become too overgrown for a regular strimmer or mower, rough strimming can be used to cut back thick grass, weeds and unwanted vegetation. This is particularly useful for gardens that haven't been maintained for some time, along property boundaries, around trees or in areas that are difficult to access.
                 </p>
 
               </div>
@@ -48,66 +52,43 @@ export default function PropertyServices() {
             </div>
             <div>
               <h3>
-                Why Choose Glenn The Handyman?
+                Rough Strimming and Cutting Back Overgrown Areas
               </h3>
+              <p>
+                Rough strimming is particularly useful for areas where grass and vegetation have grown too long for normal mowing. It allows thick grass, weeds and unwanted growth to be cut back in areas that may not have been maintained for some time.
+              </p>
+              <p>
+                This can include gardens that have become overgrown, areas around trees, property boundaries, uneven ground and parts of a plot that are difficult to access with a conventional lawn mower. Depending on the condition of the area, the work may involve cutting back several layers of growth to make the ground more accessible and manageable.
+              </p>
+              <p>
+                Rough strimming can also be useful for keeping larger areas under control throughout the year, preventing vegetation from becoming excessively overgrown and making future maintenance easier.
+              </p>
+
+              <h3>Clearing Overgrown Gardens</h3>
+              <p>
+                An overgrown garden can be difficult to know where to start with, particularly when grass, weeds, brambles and other vegetation have been left to grow for several months or even years.
+              </p>
+              <p>
+                I can help clear back neglected areas, cut down unwanted growth and make gardens easier to access and maintain. This may involve working through sections of the garden, cutting back vegetation around existing features, clearing paths or opening up areas that have become covered in growth.
+              </p>
+              <p>
+                Every garden is different, so the work required will depend on how overgrown it has become, the type of vegetation and what you want to achieve. Some gardens may simply need cutting back, while others require more substantial clearance before regular maintenance can begin.
+              </p>
+
+              <h3>What Can Be Cleared?</h3>
               <ul>
-                <li>
-                  <strong>Personal Expertise and Experience </strong>
-                  with extensive experience in garden reclamation, I ensure that even the most neglected spaces are efficiently cleared and prepared for future use. I bring a personal touch and dedication to every job.
-                </li>
-                <li>
-                  <strong>High-Quality Equipment </strong>
-                  I utilize powerful, professional-grade strimmers and other equipment capable of cutting through dense vegetation. My tools are regularly maintained to ensure they operate at peak performance, allowing me to tackle even the toughest jobs.
-                </li>
-                <li>
-                  <strong>Comprehensive Service </strong>
-                  my rough strimming and garden reclamation services are thorough. I not only clear overgrown vegetation but also address underlying issues such as removing debris, trimming trees and bushes.
-                </li>
-                <li>
-                  <strong>Safety First </strong>
-                  handling overgrown areas can be hazardous. I follow strict safety protocols and am equipped with the necessary protective gear to ensure the job is done safely and efficiently.
-                </li>
+                <li>Overgrown grass and weeds</li>
+                <li>Thick shrubs and small trees</li>
+                <li>Brambles and invasive species</li>
+                <li>Debris and unwanted vegetation</li>
+                <li>Unmanaged garden spaces</li>
               </ul>
-              <h3>My Garden Reclamation Process</h3>
-              <ol>
-                <li>
-                  <strong>Initial Assessment </strong>
-                  I begin with a detailed assessment of your garden to understand the extent of overgrowth and the specific requirements for reclamation. This helps me develop a tailored plan to effectively clear and reclaim your space.
-                </li>
-                <li>
-                  <strong>Preparation </strong>
-                  before starting the rough strimming, I clear any large debris and ensure the area is safe for work. This includes identifying and removing any obstacles that could interfere with the strimming process.
-                </li>
-                <li>
-                  <strong>Rough Strimming </strong>
-                  Using my heavy-duty strimmers, I cut through thick grass, weeds, and other vegetation. I ensure that all overgrown areas are thoroughly cleared, making way for further reclamation efforts.
-                </li>
-                <li>
-                  <strong>Mowing </strong>
-                  after the initial rough strimming, I follow up with mowing to achieve a more even and tidy appearance
-                </li>
-                <li>
-                  <strong>Final Inspection </strong>
-                  I conduct a final inspection to ensure that the area has been thoroughly cleared and that all reclamation goals have been met. I ensure that you are satisfied with the results before considering the job complete.
-                </li>
-              </ol>
 
-              <h3>
-                Coverage Areas
-              </h3>
+              <h3>Get in Touch</h3>
               <p>
-                Glenn The Handyman proudly serves the regions of Haute Vienne, Creuse, and Indre. Whether you have a property in the rolling hills of Haute Vienne, the picturesque landscapes of Creuse, or the charming countryside of Indre, I am here to help transform your overgrown spaces into beautifully reclaimed gardens.
+                If you have an overgrown garden or land that needs clearing, get in touch and tell me a little about the work involved. Photographs are useful for an initial assessment, and I can arrange a visit to look at the area and discuss what's needed.
               </p>
 
-              <h3>
-                Customer Satisfaction
-              </h3>
-              <p>
-                At Glenn The Handyman, I am dedicated to transforming neglected and overgrown spaces into beautiful, usable areas. My rough strimming and garden reclamation services are tailored to meet your specific needs, ensuring high-quality results that exceed your expectations. I am always ready to provide advice and assistance on maintaining your reclaimed garden.
-              </p>
-              <p>
-                Let Glenn The Handyman handle your rough strimming and garden reclamation needs, and watch as I bring your outdoor space back to life. Contact me today to schedule a service or to learn more about my wide range of handyman services.
-              </p>
             </div>
           </div>
           <div className={styles.beforeAndAfterGrid}>
