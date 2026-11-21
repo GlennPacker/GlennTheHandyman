@@ -60,9 +60,9 @@ export default function Gardening() {
                 This may include assembling flat-pack furniture, putting together supplied components, fitting items in place and completing the associated assembly work. If you've purchased something that needs putting together or installing and don't want to tackle it yourself, feel free to get in touch.
               </p>
 
-              <h3>Kitchen and Bathroom Units</h3>
-              <p>Supplied kitchen and bathroom units can involve a considerable amount of assembly and fitting. Depending on the product and the work required, I can help with assembling units and fitting supplied components as part of your project.</p>
-              <p>If you're planning a kitchen, bathroom or storage installation, it's best to discuss the details beforehand so that I can assess the work involved and confirm what I can undertake.</p>
+              <h3>Kitchen and Bathroom Installations</h3>
+              <p>Kitchen and bathroom installations can involve a considerable amount of work, from assembling and fitting units to installing the various components that make up the finished room. Whether it's a complete new kitchen, a bathroom renovation or replacing existing units, I can take care of the work from start to finish.</p>
+              <p>This includes assembling and fitting kitchen and bathroom units, worktops, storage, fittings and other associated items as part of the installation. If you're planning a new kitchen or bathroom, or simply looking to replace or update what's already there, I can help with the project and take care of the work involved.</p>
 
               <h3>Preparing for Installation</h3>
               <p>Before arranging an installation, it's useful to have the kit details available. This helps establish the size of the job, the components involved and whether any additional preparation is needed before assembly can begin.</p>
