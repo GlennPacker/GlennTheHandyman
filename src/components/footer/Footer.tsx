@@ -5,7 +5,7 @@ export default function Footer() {
     <div className={styles.footerContainer}>
       <div className={`${styles.footer} mx-auto`}>
         <div>
-          <strong>Phone:</strong> +33 7 70 26 20 89 <br />
+          <strong>Phone:</strong> <a href="tel:+33770262089" className={styles.nolink}>+33 7 70 26 20 89 </a><br />
           <strong>Email:</strong> glenn@glennthehandyman.eu
         </div>
 
