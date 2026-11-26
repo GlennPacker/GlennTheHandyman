@@ -15,13 +15,65 @@ export default function Gardening() {
         <div className={styles.layout}>
           <div>
             <h1>
-              Gardening
+              Gardening Services
             </h1>
 
-            <h3>Gardening and Garden Maintenance</h3>
-            <p>
-              Welcome to Glenn The Handyman Gardening Services! I understand that every outdoor space is unique and requires personalized attention. I am dedicated to providing top-notch gardening services tailored to your specific needs. From regular maintenance to complete garden improvements and general maintenance, I'm here to help you.
-            </p>
+            <p>Keeping a garden under control in the French countryside can take more time than expected. During the growing season, grass, hedges and vegetation can quickly get out of hand, particularly if a property is left unattended for periods of time.</p>
+
+            <p>I provide practical gardening services throughout Haute-Vienne, Creuse and Indre, helping homeowners keep their gardens tidy, manageable and looking cared for. Whether you need occasional help or regular maintenance, I can take care of the jobs that need doing.</p>
+
+            {/* <h3>Gardening Services Available</h3> */}
+
+            <div className={styles.gardenServiceContainer}>
+              <img src="/gardening/lawn-mowing.jpg" alt="Lawn mowing" height="125px" className={styles.gardeningServiceImage} />
+              <div>
+                <h3>Lawn Mowing & Grass Cutting</h3>
+                <p>From small lawns to larger areas of grass, keeping things cut and manageable throughout the growing season.</p>
+                <p><a href="/lawn-mowing-grass-cutting/">Find out more about lawn mowing</a></p>
+              </div>
+
+              <img src="/gardening/weeding.jpg" alt="Weeding  " height="125px" className={styles.gardeningServiceImage} />
+              <div>
+                <h3>Weeding</h3>
+                <p>Removing weeds from garden beds, paths and other areas to keep things looking neat and tidy.</p>
+                <p><a href="/weeding/">Find out more about weeding</a></p>
+              </div>
+
+              <img src="/gardening/pruning.jpg" alt="Pruning" height="125px" className={styles.gardeningServiceImage} />
+              <div>
+                <h3>Pruning & Cutting Back</h3>
+                <p>General pruning and cutting back of shrubs, bushes and unwanted growth.</p>
+                {/* <p><a href="/pruning/">Find out more about pruning</a></p> */}
+              </div>
+
+              <img src="/gardening/hedge-cutting.png" alt="Hedge Cutting" height="125px" className={styles.gardeningServiceImage} />
+              <div>
+                <h3>Hedge Cutting</h3>
+                <p>Cutting back and maintaining hedges to keep boundaries, paths and garden areas tidy.</p>
+                <p><a href="/hedge-cutting/">Find out more about hedge cutting</a></p>
+              </div>
+
+              <img src="/gardening/strimming.jpg" alt="Strimming & Garden Clearance" height="125px" className={styles.gardeningServiceImage} />
+              <div>
+                <h3>Strimming & Garden Clearance</h3>
+                <p>Tackling long grass, brambles and overgrown areas around gardens and properties.</p>
+                <p><a href="/strimming/">Find out more about garden clearance</a></p>
+              </div>
+            </div>
+
+            <h3>Gardening for Holiday Homes & Second Homes</h3>
+
+            <p>If you own a property in France but don't live here all year, keeping the garden under control can be difficult. Regular attention can prevent things becoming overgrown and means you don't have to spend your time catching up on garden work whenever you arrive.</p>
+
+            <p>I can help with occasional visits or ongoing garden maintenance, depending on what your property needs.</p>
+
+            <h3>Get in Touch</h3>
+
+            <p>If your garden needs some attention, get in touch to discuss the work. I'm happy to arrange a visit and take a look at what's needed.</p>
+
+            <p>Gardening services throughout Haute-Vienne, Creuse and Indre.</p>
+
+
 
             <div className={`${styles.gardenImageContainer} ${styles.extraRow2}`}>
               <img
@@ -38,32 +90,6 @@ export default function Gardening() {
               />
             </div>
 
-            <h3>My Services</h3>
-            <h5>Garden Maintenance</h5>
-            <ul>
-              <li>
-                <strong>Brush Cutting & Land Reclamation: </strong>
-                Take back your land with my professional brush cutting and land reclamation services. Whether it's overgrown fields, tangled brush, or unused acreage, I clear it quickly and safely. Perfect for homeowners and properties that need a fresh start. <a href="/strimming">Learn more</a>.<br /><br />
-              </li>
-              <li>
-                <strong>Strimming: </strong>
-                Strimming is perfect for taming and reclaiming overgrown garden spaces, cutting back overgrown areas to make them more manageable.<br /><br />
-                Precise strimming around edges, borders, and obstacles for a neat, tidy edges around lawns, borders and obstacles.
-              </li>
-              <li>
-                <strong>Lawn Mowing: </strong>
-                Regular mowing to keep your lawn healthy, neat, and visually appealing.
-              </li>
-              <li>
-                <strong>Weeding: </strong>
-                Efficient removal of weeds to maintain the beauty and health of your garden, ensuring a neat and tidy appearance.
-              </li>
-              <li>
-                <strong>Pruning & Trimming: </strong>
-                Cutting and shaping shrubs, hedges, and trees to promote growth and maintain shape.
-              </li>
-            </ul>
-
             <div className={`${styles.gardenImageContainer} ${styles.extraRow}`}>
               {[...Array(3)].map((x, i) =>
                 <img
@@ -76,55 +102,14 @@ export default function Gardening() {
               )}
             </div>
 
-            <h5>Landscaping</h5>
-            <ul>
-              <li>
-                <strong>Mulching & Soil Improvement: </strong>
-                Enhancing soil quality and appearance with high-quality mulch and soil amendments, promoting healthy plant growth.
-              </li>
-              <li>
-                <strong>Pathways & Patios: </strong>
-                Installation of attractive and durable garden pathways and patios to enhance your outdoor living space, perfect for relaxation and entertainment.
-              </li>
-
-              <li>
-                <strong>New Garden Gates: </strong>
-                Design and installation of stylish and functional garden gates to provide security and aesthetic appeal to your garden.
-              </li>
-            </ul>
-
-            <h5>Plant Care</h5>
-            <ul>
-              <li>
-                <strong>Planting & Transplanting: </strong>
-                Planting flowers, shrubs, and trees, ensuring they thrive in their environment and complement your landscape.
-              </li>
-              <li>
-                <strong>Watering Systems: </strong>
-                Installation and maintenance of efficient irrigation systems to keep your garden hydrated and healthy.
-              </li>
-            </ul>
-
-            <h5>Seasonal Services</h5>
-            <ul>
-              <li>
-                <strong>Spring & Autumn Cleanup: </strong>
-                Comprehensive clean-up services to prepare your garden for the new season and maintain its beauty throughout the year.
-              </li>
-              <li>
-                <strong>Seasonal Planting: </strong>
-                Planting seasonal flowers and vegetables to add color and interest to your garden year-round, keeping your outdoor space vibrant and appealing.
-              </li>
-            </ul>
-
           </div>
-          <div className={styles.videoDiv}>
+          {/* <div className={styles.videoDiv}>
             <VideoComponent
-              width="450px"
-              height="800px"
+              width="400px"
+              height="700px"
               video="DgqMrdJkj9s"
             />
-          </div>
+          </div> */}
         </div>
         <div className={styles.gardenImageContainer}>
           {[...Array(6)].map((x, i) =>

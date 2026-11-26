@@ -2,6 +2,7 @@ import VideoComponent from "@/components/videoComponent/VideoComponent";
 import styles from "./page.module.css";
 import { BeforeAndAfter } from "@/components/beforeAndAfter/BeforeAndAfter";
 import Reviews from "@/components/reviews/Reviews";
+import { Metadata } from "next";
 
 const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
   [
@@ -15,6 +16,11 @@ const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
     }
   ]
 ))
+
+export const metadata: Metadata = {
+  title: 'Strimming Services in France | Glenn The Handyman',
+  description: 'Professional strimming services in France, including garden clearance and overgrown vegetation removal across Haute-Vienne, Creuse & Indre.',
+}
 
 export default function PropertyServices() {
   return (
