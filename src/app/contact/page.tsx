@@ -12,7 +12,12 @@ export default function Contact() {
 
         <div className={styles.layout}>
           <div className={styles.form}>
-            <ContactForm />
+
+            <div className={styles.twoColumn}>
+              <ContactForm />
+              <img src="/contact.png" alt="Glenn The Handyman" className={styles.contactImage} height="300" />
+            </div>
+
           </div>
 
           <div className={styles.phone}>

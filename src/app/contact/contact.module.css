@@ -7,6 +7,12 @@
   gap: 10px;
 }
 
+.twoColumn {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: auto auto;
+}
+
 .phone {
   grid-area: phone;
 }
