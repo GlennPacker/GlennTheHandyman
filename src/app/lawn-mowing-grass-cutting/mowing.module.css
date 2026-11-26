@@ -14,13 +14,18 @@
   margin-bottom: 2rem;
 }
 
-.videoDiv {
+/* .videoDiv {
   display: none;
-}
+} */
 
 @media (min-width: 1150px) {
-  .videoDiv {
+  .videoDivLarge {
     display: block;
+    float: right;
+  }
+
+  .videoDivSmall {
+    display: none;
   }
 
   /* .layout {
@@ -29,21 +34,32 @@
   } */
 }
 
+@media (max-width: 1150px) {
+  .videoDivSmall {
+    display: flex;
+    justify-content: center;
+  }
+
+  .videoDivLarge {
+    display: none;
+  }
+}
+
 /* @media (min-width: 1150px) and (max-width: 1450px) {
   .layout {
-    grid-template-columns: 570px 450px;
+    grid-template-columns: 570px 300px;
   }
 }
 
 @media (min-width: 1450px) {
   .layout {
-    grid-template-columns: 830px 450px;
+    grid-template-columns: 830px 300px;
   }
 }
 
 @media (min-width: 1730px) {
   .layout {
-    grid-template-columns: 1090px 450px;
+    grid-template-columns: 1090px 300px;
   }
 } */
 
@@ -55,7 +71,7 @@
 }
 
 .gardenImageContainer {
-  max-height: 325px;
+  max-height: 240px;
   overflow: hidden;
   margin-bottom: 1rem;
 }

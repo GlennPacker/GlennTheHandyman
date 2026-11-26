@@ -1,5 +1,5 @@
 import VideoComponent from "@/components/videoComponent/VideoComponent";
-import styles from "./gardening.module.css";
+import styles from "./mowing.module.css";
 import Reviews from "@/components/reviews/Reviews";
 import { Metadata } from "next";
 
@@ -13,6 +13,14 @@ export default function Mowing() {
     <main>
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={styles.layout}>
+          <div className={styles.videoDivLarge}>
+            <VideoComponent
+              width="300px"
+              height="530px"
+              video="GWfy8MTiECk"
+            />
+          </div>
+
           <div>
             <h1>Lawn Mowing & Grass Cutting Service</h1>
 
@@ -52,10 +60,7 @@ export default function Mowing() {
                 alt="Mowing"
               />
             </div>
-            <h3>Larger Grassy Areas &amp; Rough Cutting</h3>
-
-
-
+            <h3>Larger Grassy Areas & Rough Cutting</h3>
 
             <p>Not every property has a neat lawn. Rural homes often have larger grassy areas, rough sections and awkward spaces that need a different approach to ordinary lawn mowing.</p>
 
@@ -74,13 +79,13 @@ export default function Mowing() {
             <p>I cover Haute-Vienne, Creuse and Indre, providing lawn mowing and grass-cutting services for private homes, holiday properties and rural gardens.</p>
 
           </div>
-          {/* <div className={styles.videoDiv}>
+          <div className={styles.videoDivSmall}>
             <VideoComponent
-              width="400px"
-              height="700px"
-              video="DgqMrdJkj9s"
+              width="300px"
+              height="530px"
+              video="GWfy8MTiECk"
             />
-          </div> */}
+          </div>
         </div>
 
 
