@@ -22,8 +22,6 @@ export default function Gardening() {
 
             <p>I provide practical gardening services throughout Haute-Vienne, Creuse and Indre, helping homeowners keep their gardens tidy, manageable and looking cared for. Whether you need occasional help or regular maintenance, I can take care of the jobs that need doing.</p>
 
-            {/* <h3>Gardening Services Available</h3> */}
-
             <div className={styles.gardenServiceContainer}>
               <img src="/gardening/lawn-mowing.jpg" alt="Lawn mowing" height="125px" className={styles.gardeningServiceImage} />
               <div>
