@@ -2,6 +2,7 @@ import VideoComponent from "@/components/videoComponent/VideoComponent";
 import styles from "./page.module.css";
 import { BeforeAndAfter } from "@/components/beforeAndAfter/BeforeAndAfter";
 import Reviews from "@/components/reviews/Reviews";
+import { Metadata } from "next";
 
 const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => (
   [
@@ -15,6 +16,11 @@ const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => (
     }
   ]
 ))
+
+export const metadata: Metadata = {
+  title: 'Pressure Washing Services in France | Glenn The Handyman',
+  description: 'Professional pressure washing services in France, including patio, driveway and exterior surface cleaning across Haute-Vienne, Creuse & Indre.',
+}
 
 export default function PropertyServices() {
   return (

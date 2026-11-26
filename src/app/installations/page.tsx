@@ -1,6 +1,12 @@
 import { Gallery } from "@/components/gallery/Gallery";
 import styles from "./page.module.css";
 import Reviews from "@/components/reviews/Reviews";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: 'Installation Services in France | Glenn The Handyman',
+  description: 'Professional installation services in France, including garden building assembly, pool installation, and other home improvement projects across Haute-Vienne, Creuse & Indre.',
+}
 
 const gallery = ['installations', 'pool', 'poly-tunnel'].map(i => ({
   src: `/installations/${i}.jpg`,

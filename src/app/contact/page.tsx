@@ -1,6 +1,12 @@
 import ContactForm from "@/components/contactForm/ContactForm";
 import styles from "./contact.module.css";
 import Button from 'react-bootstrap/Button';
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: 'Contact | Glenn The Handyman',
+  description: 'Getting in contact with Glenn The Handyman for property maintenance, gardening, repairs and home improvements in Haute-Vienne, Creuse and Indre.',
+}
 
 export default function Contact() {
   return (

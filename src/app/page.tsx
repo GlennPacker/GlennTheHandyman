@@ -121,7 +121,7 @@ export default function Home() {
             Looking after a second home in France?
           </h3>
           <p>
-            If you own a property in Haute-Vienne, Creuse or Indre but don't live here all year, keeping on top of maintenance can be difficult. I can help with gardening, repairs and general property maintenance while you're away, so there's less to deal with when you next visit.
+            If you own a property in Haute-Vienne, Creuse or Indre but don't live here all year, keeping on top of maintenance can be difficult. I can help with gardening, repairs and general property maintenance while you're away, so there's less to deal with when you next visit. &nbsp;
 
             <a href="/secondHomePropertyMaintenance" className={styles.linkButton}>
               Property maintenance while you're away

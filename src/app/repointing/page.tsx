@@ -1,6 +1,7 @@
 import styles from "./page.module.css";
 import { BeforeAndAfter } from "@/components/beforeAndAfter/BeforeAndAfter";
 import Reviews from "@/components/reviews/Reviews";
+import { Metadata } from "next";
 // import VideoComponent from "@/components/videoComponent/VideoComponent";
 import { headers } from 'next/headers';
 
@@ -17,6 +18,11 @@ const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
     }
   ]
 ))
+
+export const metadata: Metadata = {
+  title: 'Repointing Services in France | Glenn The Handyman',
+  description: 'Professional repointing services, including stone and lime repointing.',
+}
 
 export default function Repointing() {
   const headersList = headers();

@@ -1,6 +1,12 @@
 import VideoComponent from "@/components/videoComponent/VideoComponent";
 import styles from "./gardening.module.css";
 import Reviews from "@/components/reviews/Reviews";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: 'Gardening Services in France | Glenn The Handyman',
+  description: 'Professional gardening services in France, including lawn mowing, weeding, pruning, and garden maintenance across Haute-Vienne, Creuse & Indre.',
+}
 
 export default function Gardening() {
   return (
