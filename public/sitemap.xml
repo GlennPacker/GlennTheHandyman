@@ -2,62 +2,92 @@
     <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/</loc>
+        <loc>https://www.glennthehandyman.eu/</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/strimming</loc>
+        <loc>https://www.glennthehandyman.eu/weeding</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/siret</loc>
+        <loc>https://www.glennthehandyman.eu/tiling</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/services</loc>
+        <loc>https://www.glennthehandyman.eu/strimming</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/rib</loc>
+        <loc>https://www.glennthehandyman.eu/siret</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/reviews</loc>
+        <loc>https://www.glennthehandyman.eu/services</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/repointing</loc>
+        <loc>https://www.glennthehandyman.eu/secondHomePropertyMaintenance</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/pressure-wash</loc>
+        <loc>https://www.glennthehandyman.eu/rib</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/painting</loc>
+        <loc>https://www.glennthehandyman.eu/reviews</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/installations</loc>
+        <loc>https://www.glennthehandyman.eu/repointing</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/gardening</loc>
+        <loc>https://www.glennthehandyman.eu/pressure-wash</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
       <url>
-        <loc>https://www.vueduvallonhandyman.fr/contact</loc>
+        <loc>https://www.glennthehandyman.eu/painting</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/mentionsLegales</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/lawn-mowing-grass-cutting</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/installations</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/hedge-cutting</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/gardening</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+      <url>
+        <loc>https://www.glennthehandyman.eu/contact</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
       </url>
