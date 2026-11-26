@@ -20,6 +20,12 @@ const services = [{
   alt: 'repointing',
   title: 'Repointing',
   availableFrance: false,
+}, {
+  href: 'lawn-mowing-grass-cutting',
+  src: '/gardening/lawn-mowing.jpg',
+  alt: 'mowing',
+  title: 'Mowing and Grass Cutting',
+  availableFrance: true,
 },
 {
   href: 'installations',
@@ -52,6 +58,12 @@ const services = [{
   src: `/studwalls/studwall.jpg`,
   alt: 'stud walls',
   title: 'Stud walls',
+  availableFrance: false
+}, {
+  href: 'weeding',
+  src: `/gardening/weed-retardant and weeding.jpg`,
+  alt: 'weeding',
+  title: 'Weeding & Surpression',
   availableFrance: false
 },
 {
