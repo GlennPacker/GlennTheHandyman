@@ -10,7 +10,7 @@
 .gardenServiceContainer {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 150px auto;
   margin-bottom: 2rem;
 }
 
@@ -59,8 +59,6 @@
 }
 
 .gardenImageContainer {
-  /* display: grid;
-  grid-template-columns: repeat(6, auto); */
   max-height: 325px;
   overflow: hidden;
 }
