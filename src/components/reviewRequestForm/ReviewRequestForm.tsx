@@ -52,7 +52,7 @@ const ReviewForm = () => {
     } as ReviewRequestFormModel);
   }
 
-  let url = 'https://vueduvallonhandyman.fr/review?'
+  let url = 'https://glennthehandyman.eu/review?'
   const {
     gardening,
     generalMaintenance,

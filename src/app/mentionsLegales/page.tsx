@@ -4,8 +4,8 @@ export default function MentionsLegales() {
       <h1>Mentions Légales / Legal Notices</h1>
 
       <h2>1. Éditeur du site / Website Publisher</h2>
-      <p>Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN), il est précisé aux utilisateurs du site vueduvallonhandyman.fr l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi.</p>
-      <p>In accordance with French Law No. 2004-575 of June 21, 2004, for Confidence in the Digital Economy (LCEN), users of the website vueduvallonhandyman.fr are informed of the identity of the parties responsible for its creation and maintenance:</p>
+      <p>Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN), il est précisé aux utilisateurs du site glennthehandyman.eu.fr l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi.</p>
+      <p>In accordance with French Law No. 2004-575 of June 21, 2004, for Confidence in the Digital Economy (LCEN), users of the website glennthehandyman.eu.fr are informed of the identity of the parties responsible for its creation and maintenance:</p>
       <ul>
         <li>Nom commercial / Trading Name: Gelnn the Handyman</li>
         <li>Propriétaire et Directeur de la publication / Owner &amp; Publication Director: Glenn Packer, Entrepreneur Individuel (Micro-entrepreneur)</li>
@@ -18,7 +18,7 @@ export default function MentionsLegales() {
       </ul>
 
       <h2>2. Website Hosting</h2>
-      <p>The website vueduvallonhandyman.fr is hosted by:</p>
+      <p>The website glennthehandyman.eu.fr is hosted by:</p>
       <ul>
         <li>Hosting Provider: Vercel</li>
         <li>Address:  201 Mission St #300, San Francisco, CA 94105, United States</li>
@@ -26,7 +26,7 @@ export default function MentionsLegales() {
       </ul>
 
       <h2>3. Protection des données personnelles (RGPD) / Personal Data Protection (GDPR)</h2>
-      <p>Le site vueduvallonhandyman.fr respecte la vie privée de ses utilisateurs et se conforme au Règlement Général sur la Protection des Données (RGPD).</p>
+      <p>Le site glennthehandyman.eu.fr respecte la vie privée de ses utilisateurs et se conforme au Règlement Général sur la Protection des Données (RGPD).</p>
       <ul>
         <li>Collecte et utilisation des données / Data Collection &amp; Use: Aucune donnée personnelle n'est collectée automatiquement lors de la navigation sur ce site. Les seules données traitées sont celles que vous transmettez volontairement en nous contactant par téléphone, par e-mail ou via le formulaire de contact, dans le seul but de répondre à votre demande de renseignements ou de devis.</li>
         <li>Conservation des données / Data Retention: Vos coordonnées et échanges ne sont pas conservés ni enregistrés dans une base de données commerciale une fois le traitement de votre demande terminé (sauf obligation légale de facturation en cas de prestation réalisée).</li>
