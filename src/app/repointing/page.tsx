@@ -80,7 +80,7 @@ export default function Repointing() {
                 I repair and patch damaged stone walls to restore their structural integrity and aesthetic appeal, addressing cracks, holes, or missing pieces of stone.
               </li>
               <li>
-                <strong>Clean-Up and Finish</strong>
+                <strong>Clean-Up and Finish: </strong>
                 I clean the stone surfaces and ensure all joints are neatly finished, leaving your property looking pristine.
               </li>
             </ul>
