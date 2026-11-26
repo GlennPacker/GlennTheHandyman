@@ -14,38 +14,27 @@
   margin-bottom: 2rem;
 }
 
-.videoDiv {
-  display: none;
-}
-
 @media (min-width: 1150px) {
-  .videoDiv {
+  .videoDivLarge {
     display: block;
+    float: right;
   }
 
-  /* .layout {
-    display: grid;
-    gap: 10px;
-  } */
-}
-
-/* @media (min-width: 1150px) and (max-width: 1450px) {
-  .layout {
-    grid-template-columns: 570px 450px;
+  .videoDivSmall {
+    display: none;
   }
 }
 
-@media (min-width: 1450px) {
-  .layout {
-    grid-template-columns: 830px 450px;
+@media (max-width: 1150px) {
+  .videoDivSmall {
+    display: flex;
+    justify-content: center;
+  }
+
+  .videoDivLarge {
+    display: none;
   }
 }
-
-@media (min-width: 1730px) {
-  .layout {
-    grid-template-columns: 1090px 450px;
-  }
-} */
 
 .gardeningImage {
   width: 240px;

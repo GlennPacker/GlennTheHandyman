@@ -1,5 +1,6 @@
 import styles from "./weeding.module.css";
 import Reviews from "@/components/reviews/Reviews";
+import VideoComponent from "@/components/videoComponent/VideoComponent";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -12,6 +13,14 @@ export default function Weeding() {
     <main>
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={styles.layout}>
+          <div className={styles.videoDivLarge}>
+            <VideoComponent
+              width="300px"
+              height="530px"
+              video="54Jbah_d6UY"
+            />
+          </div>
+
           <div>
             <h1>Weeding Service</h1>
 
@@ -114,6 +123,13 @@ export default function Weeding() {
 
             <p>Weeding services throughout Haute-Vienne, Creuse and Indre.</p>
 
+          </div>
+          <div className={styles.videoDivSmall}>
+            <VideoComponent
+              width="300px"
+              height="530px"
+              video="54Jbah_d6UY"
+            />
           </div>
         </div>
 
