@@ -47,7 +47,7 @@ export default function Gardening() {
               </li>
               <li>
                 <strong>Strimming: </strong>
-                Strimming is perfect for taming and reclaiming overgrown garden spaces, Cutting back overgrown areas to make them more manageable.<br /><br />
+                Strimming is perfect for taming and reclaiming overgrown garden spaces, cutting back overgrown areas to make them more manageable.<br /><br />
                 Precise strimming around edges, borders, and obstacles for a neat, tidy edges around lawns, borders and obstacles.
               </li>
               <li>
