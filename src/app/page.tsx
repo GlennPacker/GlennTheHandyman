@@ -1,6 +1,13 @@
 import Reviews from "@/components/reviews/Reviews";
 import styles from "./page.module.css";
 import ReviewSummary from "@/components/reviewSummary/reviewSummary";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: 'Glenn The Handyman',
+  description: 'Handyman, Gardening & Property Maintenance in Haute-Vienne & Creuse | Glenn The Handyman',
+}
+
 
 export default function Home() {
   return (
