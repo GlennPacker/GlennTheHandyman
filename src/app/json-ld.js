@@ -17,6 +17,7 @@ export const jsonLd =
     "@type": "PostalAddress",
     "addressLocality": "Bersac-sur-Rivalier",
     "postalCode": "87370",
+    "streetAddress":"4 Rte de Maillofargueix",
     "addressRegion": "Nouvelle-Aquitaine",
     "addressCountry": "FR"
   },
