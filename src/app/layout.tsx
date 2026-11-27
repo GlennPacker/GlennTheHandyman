@@ -6,6 +6,7 @@ import BootstrapClient from '@/components/bootstrapClient/BootstrapClient.js';
 import Navigation from "@/components/nav/Nav";
 import Footer from "@/components/footer/Footer";
 import styles from './layout.module.css';
+import { jsonLd } from './json-ld';
 
 export default function RootLayout({
   children,
@@ -14,7 +15,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+
       <body className={inter.className}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <Navigation />
         {children}
         <div className={styles.spacer}>&nbsp;</div>
