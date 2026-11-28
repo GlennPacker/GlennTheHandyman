@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const glob = require('glob');
 
-const SITE_URL = process.env.SITE || 'https://www.glennthehandyman.eu';
+const SITE_URL = process.env.SITE2 || 'https://www.glennthehandyman.eu';
 
 // Get all static routes from the pages directory
 function getStaticRoutes() {
