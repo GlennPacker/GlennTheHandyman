@@ -16,8 +16,8 @@ export type ReviewFormModel = {
   gutters: boolean;
   tiling: boolean;
   painting: boolean;
-  department: string | null;
-  town: string | null;
+  department: string;
+  town: string;
   installations: boolean;
   repairs: boolean;
   studWalls: boolean;

@@ -17,8 +17,7 @@ export default function HauteVienne() {
             <div className={styles.container}>
               <h1>Handyman, Painting, Mowing & Gardening Services in Haute-Vienne (87)</h1>
               <p>
-                Based in <strong>Bersac-sur-Rivalier</strong> on the A20 corridor, I provide practical handyman, painting, mowing, gardening, and property maintenance services across the entire
-                <strong>Haute-Vienne (87)</strong> department—from <strong>Limoges</strong>, <strong>Bellac</strong>, and <strong>Saint-Junien</strong> to <strong>Eymoutiers</strong> and <strong>Saint-Yrieix-la-Perche</strong>. Whether you live in Haute-Vienne year-round or own a holiday home that needs regular care between visits, I help keep your house, stonework, and grounds well-maintained and under control.
+                Based in <strong>Bersac-sur-Rivalier</strong> on the A20 corridor, I provide practical handyman, painting, mowing, gardening, and property maintenance services across the entire <strong>Haute-Vienne (87)</strong> department—from <strong>Limoges</strong>, <strong>Bellac</strong>, and <strong>Saint-Junien</strong> to <strong>Eymoutiers</strong> and <strong>Saint-Yrieix-la-Perche</strong>. Whether you live in Haute-Vienne year-round or own a holiday home that needs regular care between visits, I help keep your house, stonework, and grounds well-maintained and under control.
               </p>
 
 

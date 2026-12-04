@@ -76,7 +76,7 @@ export default function ReviewSummary() {
         </div>
         <div className={styles.reviewCards}>
           {orderedData.map((review, index) => (
-            index < 4 &&
+            index < 8 &&
             <ReviewSummaryArticle
               key={review.name}
               service={service(review)}

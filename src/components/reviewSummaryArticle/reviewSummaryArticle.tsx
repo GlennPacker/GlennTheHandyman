@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './reviewSummaryArticle.module.css';
 
 type ReviewSummaryArticleProps = {
@@ -6,6 +7,8 @@ type ReviewSummaryArticleProps = {
     title?: string;
     message: string
     name: string;
+    town: string;
+    department: string;
 };
 
 export default function ReviewSummaryArticle({
@@ -13,11 +16,19 @@ export default function ReviewSummaryArticle({
     reviewTitle,
     title,
     message,
-    name
+    name,
+    department,
+    town
 }: ReviewSummaryArticleProps) {
     const splitDescription = (message).split(' ').length
     if (splitDescription > 45) {
         message = message.split(' ').slice(0, 45).join(' ') + '... '
+    }
+
+    const firstName = name.split(' ')[0];
+    const lastName = name.split(' ')[1];
+    if (lastName && lastName.length > 1 && firstName && firstName.length > 1) {
+        name = name.split(' ')[0][0] + ' ' + name.split(' ')[1]
     }
 
     return (
@@ -30,7 +41,10 @@ export default function ReviewSummaryArticle({
             <p>{message}
                 {splitDescription > 45 && <a href="/reviews">Read more</a>}
             </p>
-            <span className={styles.reviewAuthor}>{name}</span>
-        </article>
+            <span className={styles.authorLine}>
+                <span className={styles.reviewAuthor}>{name} </span>
+                {town && <span>({town})</span>}
+            </span>
+        </article >
     );
 }
