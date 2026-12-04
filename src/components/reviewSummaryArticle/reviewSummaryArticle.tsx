@@ -2,20 +2,22 @@ import styles from './reviewSummaryArticle.module.css';
 
 type ReviewSummaryArticleProps = {
     service: string;
-    title: string;
-    description: string;
-    author: string;
+    reviewTitle?: string;
+    title?: string;
+    message: string
+    name: string;
 };
 
 export default function ReviewSummaryArticle({
     service,
+    reviewTitle,
     title,
-    description,
-    author,
+    message,
+    name
 }: ReviewSummaryArticleProps) {
-    const splitDescription = description.split(' ').length
+    const splitDescription = (message).split(' ').length
     if (splitDescription > 45) {
-        description = description.split(' ').slice(0, 45).join(' ') + '... '
+        message = message.split(' ').slice(0, 45).join(' ') + '... '
     }
 
     return (
@@ -24,11 +26,11 @@ export default function ReviewSummaryArticle({
                 ★★★★★
             </div>
             <span className={styles.reviewService}>{service}</span>
-            <h3>{title}</h3>
-            <p>{description}
-                {splitDescription > 50 && <a href="/reviews">Read more</a>}
+            <h3>{reviewTitle || title}</h3>
+            <p>{message}
+                {splitDescription > 45 && <a href="/reviews">Read more</a>}
             </p>
-            <span className={styles.reviewAuthor}>{author}</span>
+            <span className={styles.reviewAuthor}>{name}</span>
         </article>
     );
 }

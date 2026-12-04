@@ -4,37 +4,6 @@ import Link from 'next/link';
 import reviewData from '../reviews/ReviewData.json';
 import { ReviewFormModel } from '@/types/reviewFormModel';
 
-
-const reviews = [
-  {
-    service: "STONEWORK & REPOINTING",
-    title: "Quality workmanship",
-    description: 'Lorraine praised the speed and high standard of the work carried out on the stone walls of her property.',
-    author: "Lorraine G",
-  },
-  {
-    service: "GARDEN CLEARANCE",
-    title: "Reliable and hardworking",
-    description:
-      "Chris was pleased with the substantial hedge clearance work and booked further work afterwards.",
-    author: "Chris",
-  },
-  {
-    service: "PROPERTY MAINTENANCE",
-    title: "Help from overseas",
-    description:
-      "Danielle appreciated the communication and practical help getting her French property and garden in order while living in the United States.",
-    author: "Danielle D",
-  },
-  {
-    service: "REGULAR GARDENING",
-    title: "Ongoing property care",
-    description:
-      "Douglas highlighted the value of regular visits covering pruning, weeding, log stacking and pressure washing.",
-    author: "Douglas S",
-  },
-];
-
 export default function ReviewSummary() {
   const orderedData = reviewData.sort((a, b) => (a.id > b.id ? -1 : 0)) as [ReviewFormModel]
 
@@ -111,9 +80,7 @@ export default function ReviewSummary() {
             <ReviewSummaryArticle
               key={review.name}
               service={service(review)}
-              title={review.title}
-              description={review.message}
-              author={review.name}
+              {...review}
             />
           ))}
 

@@ -63,7 +63,7 @@ const services = [{
   href: 'weeding',
   src: `/gardening/weed-retardant and weeding.jpg`,
   alt: 'weeding',
-  title: 'Weeding & Surpression',
+  title: 'Weeds and Prevention',
   availableFrance: false
 },
 {
