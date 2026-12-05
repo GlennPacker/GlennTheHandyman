@@ -181,7 +181,7 @@ export default function Services() {
               Cleaning gutters and removing accumulated leaves, moss and other debris, as well as dealing with leaking joints, damaged sections and general guttering repairs.
             </p>
             <p>
-              <Link href="/gutters">Find out more about gutter cleaning, repairs and installation.</Link>
+              <Link href="/gutters">Find out more about gutter cleaning and repairs.</Link>
             </p>
 
             <h4>Plasterboarding and Suspended Ceilings</h4>
