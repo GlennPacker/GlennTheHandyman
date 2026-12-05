@@ -68,6 +68,45 @@ export default function HauteVienne() {
                   <div className={styles.comparisonItem}>
                     <span className={styles.comparisonLabel}>Before</span>
                     <img
+                      src="/hauteVienne/water but project before.jpg"
+                      alt="Water but project before in Haute-Vienne"
+                      width={450}
+                      height={450}
+                      loading="eager"
+                    />
+
+                  </div>
+                  <div className={styles.comparisonItem}>
+                    <span className={styles.comparisonLabel}>After</span>
+                    <img
+                      src="/hauteVienne/water but project after.jpg"
+                      alt="Water but project after in Haute-Vienne"
+                      width={450}
+                      height={450}
+                      loading="eager"
+                    />
+                  </div>
+                </div>
+                <figcaption className={styles.figcaption}>
+                  Water butt project in Haute-Vienne (87)
+                </figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section id="holiday-home-care" className={styles.section}>
+            <div className={`${styles.container} ${styles.splitLayout}`}>
+              <div>
+                <h2>Holiday Home & Second-Property Care</h2>
+                <p>
+                  If you live abroad or elsewhere in France, a few months away can leave lawns overgrown and gutters blocked. I arrange regular or pre-arrival visits across Haute-Vienne—with photo updates while you are away—so your property is ready to enjoy the moment you arrive.
+                </p>
+              </div>
+              <figure className={styles.figure}>
+                <div className={styles.beforeAfterPair}>
+                  <div className={styles.comparisonItem}>
+                    <span className={styles.comparisonLabel}>Before</span>
+                    <img
                       src="/hauteVienne/garden before service.jpg"
                       alt="Garden before service in Haute-Vienne"
                       width={450}
@@ -91,18 +130,7 @@ export default function HauteVienne() {
                   Rough strimming and garden clearance in Haute-Vienne (87)
                 </figcaption>
               </figure>
-            </div>
-          </section>
-
-          <section id="holiday-home-care" className={styles.section}>
-            <div className={`${styles.container} ${styles.splitLayout}`}>
-              <div>
-                <h2>Holiday Home & Second-Property Care</h2>
-                <p>
-                  If you live abroad or elsewhere in France, a few months away can leave lawns overgrown and gutters blocked. I arrange regular or pre-arrival visits across Haute-Vienne—with photo updates while you are away—so your property is ready to enjoy the moment you arrive.
-                </p>
-              </div>
-              <figure className={styles.figure}>
+              {/* <figure className={styles.figure}>
                 <img
                   src="/hauteVienne/weed retardent.jpg"
                   alt="Weed Suppression and Retardent Service in Haute-Vienne"
@@ -110,7 +138,7 @@ export default function HauteVienne() {
                   height={450}
                   loading="lazy"
                 />
-              </figure>
+              </figure> */}
             </div>
           </section>
 
