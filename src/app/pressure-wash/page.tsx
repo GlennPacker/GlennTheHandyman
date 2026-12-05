@@ -27,10 +27,8 @@ export default function PropertyServices() {
     <main>
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={`${styles.contentLayout} mx-auto`}>
-
           <div className={styles.layout}>
             <div className={styles.videoParaLayout}>
-
               <div>
                 <h1>Pressure Washing</h1>
                 <h3>
@@ -57,24 +55,24 @@ export default function PropertyServices() {
             </h3>
             <p>
               I can pressure wash a variety of outdoor areas, including:
-              <ul>
-                <li>
-                  <strong>Patios and terraces: </strong>
-                  Removing built-up dirt, moss and algae from paved and stone surfaces.</li>
-                <li>
-                  <strong>Driveways and paths: </strong>
-                  Cleaning concrete, paving and other suitable hard surfaces.
-                </li>
-                <li>
-                  <strong>Garden walls and steps: </strong>
-                  Removing dirt and surface build-up where appropriate.
-                </li>
-                <li>
-                  <strong>Exterior surfaces: </strong>
-                  Cleaning suitable outdoor areas around your property.
-                </li>
-              </ul>
             </p>
+            <ul>
+              <li>
+                <strong>Patios and terraces: </strong>
+                Removing built-up dirt, moss and algae from paved and stone surfaces.</li>
+              <li>
+                <strong>Driveways and paths: </strong>
+                Cleaning concrete, paving and other suitable hard surfaces.
+              </li>
+              <li>
+                <strong>Garden walls and steps: </strong>
+                Removing dirt and surface build-up where appropriate.
+              </li>
+              <li>
+                <strong>Exterior surfaces: </strong>
+                Cleaning suitable outdoor areas around your property.
+              </li>
+            </ul>
             <h3>A Practical Approach</h3>
             <p>
               Different surfaces require different approaches. I assess the area before starting and adjust the pressure and cleaning method to suit the material. This helps avoid unnecessary damage to paving, pointing and other surfaces.
