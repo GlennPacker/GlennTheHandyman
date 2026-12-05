@@ -1,0 +1,172 @@
+.pageLayout {
+  margin-top: 3rem;
+  width: 90%;
+  max-width: 1620px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.container {
+  margin: 0 3rem;
+  padding: 0 20px;
+}
+
+.hero {
+  background: #eef4f0;
+  border-bottom: 1px solid #dce3de;
+  padding: 48px 0;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  margin: 0 0 24px;
+}
+
+.figure {
+  margin: 0;
+}
+
+.beforeAfterPair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.comparisonItem {
+  position: relative;
+}
+
+.comparisonLabel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 1;
+  background: rgba(34, 38, 36, 0.85);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.pageLayout img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #5a635e;
+}
+
+.section {
+  padding: 48px 0;
+  border-bottom: 1px solid #dce3de;
+}
+
+.section:last-of-type {
+  border-bottom: none;
+}
+
+.list {
+  padding-left: 20px;
+  margin: 0 0 24px;
+}
+
+.list li {
+  margin-bottom: 10px;
+}
+
+.note {
+  font-size: 0.94rem;
+  color: #5a635e;
+  margin-top: 20px;
+}
+
+.areasList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    ".     north   ."
+    "west  central east"
+    ".     south   .";
+  gap: 16px;
+}
+
+.areasList li {
+  background: #f9fbf9;
+  border: 1px solid #dce3de;
+  border-left: 4px solid #2d4f38;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 0;
+}
+
+.areaNorth {
+  grid-area: north;
+}
+
+.areaCentral {
+  grid-area: central;
+}
+
+.areaEast {
+  grid-area: east;
+}
+
+.areaWest {
+  grid-area: west;
+}
+
+.areaSouth {
+  grid-area: south;
+}
+
+.contactLinkBox {
+  padding: 32px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #2d4f38;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+@media (max-width: 780px) {
+  .beforeAfterPair {
+    grid-template-columns: 1fr;
+  }
+
+  .comparisonItem img {
+    height: 450px;
+  }
+
+  .areasList {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "north"
+      "central"
+      "east"
+      "west"
+      "south";
+  }
+}

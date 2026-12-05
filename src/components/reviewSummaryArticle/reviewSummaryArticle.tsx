@@ -11,6 +11,9 @@ type ReviewSummaryArticleProps = {
     department: string;
 };
 
+const hasDepartmentPage = (department: string) => ['haute vienne', 'creuse', 'indre'].includes(department.toLocaleLowerCase());
+const departmentPage = (department: string) => department.toLocaleLowerCase() === 'haute vienne' ? 'handyman-gardening-haute-vienne' : department.toLocaleLowerCase();
+
 export default function ReviewSummaryArticle({
     service,
     reviewTitle,
@@ -43,7 +46,8 @@ export default function ReviewSummaryArticle({
             </p>
             <span className={styles.authorLine}>
                 <span className={styles.reviewAuthor}>{name} </span>
-                {town && <span>({town})</span>}
+                {!hasDepartmentPage(department) && town && <span>({town})</span>}
+                {hasDepartmentPage(department) && town && <Link className={styles.departmentlink} href={`/${departmentPage(department)}`}>({town})</Link>}
             </span>
         </article >
     );

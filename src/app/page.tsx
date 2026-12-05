@@ -2,6 +2,7 @@ import Reviews from "@/components/reviews/Reviews";
 import styles from "./page.module.css";
 import ReviewSummary from "@/components/reviewSummary/reviewSummary";
 import { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: 'Glenn The Handyman',
@@ -87,7 +88,7 @@ export default function Home() {
           </ul>
           <p>
             Glenn The Handyman provides reliable property maintenance, gardening, clearance, and home installation services
-            across Haute-Vienne (87), Creuse (23), and Indre (36).
+            across <Link href="handyman-gardening-haute-vienne">Haute-Vienne (87)</Link>, <Link href="creuse">Creuse (23)</Link> and <Link href="indre">Indre (36)</Link>.
           </p>
           <p>
             I regularly assist homeowners and second-home owners in surrounding towns and villages including
@@ -128,7 +129,7 @@ export default function Home() {
             Looking after a second home in France?
           </h3>
           <p>
-            If you own a property in Haute-Vienne, Creuse or Indre but don't live here all year, keeping on top of maintenance can be difficult. I can help with gardening, repairs and general property maintenance while you're away, so there's less to deal with when you next visit. &nbsp;
+            If you own a property in <Link href="handyman-gardening-haute-vienne">Haute-Vienne (87)</Link>, <Link href="creuse">Creuse (23)</Link> or <Link href="indre">Indre (36)</Link> but don't live here all year, keeping on top of maintenance can be difficult. I can help with gardening, repairs and general property maintenance while you're away, so there's less to deal with when you next visit. &nbsp;
 
             <a href="/secondHomePropertyMaintenance" className={styles.linkButton}>
               Property maintenance while you're away

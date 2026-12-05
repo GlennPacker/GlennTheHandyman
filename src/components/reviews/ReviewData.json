@@ -290,6 +290,7 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
+    "UK": false,
     "gardening": false,
     "generalMaintenance": false,
     "gutters": false,
@@ -620,7 +621,7 @@
   },
   {
     "customMadeGates": false,
-    "department": "Haute Vienne",
+    "department": "Correze",
     "gardening": false,
     "generalMaintenance": false,
     "gutters": false,

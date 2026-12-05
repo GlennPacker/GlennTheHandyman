@@ -33,7 +33,7 @@ const ReviewForm = () => {
 
   const initState: ReviewFormModel = {
     department: "Haute Vienne",
-    town: null,
+    town: '',
     id: 0,
     gardening: false,
     generalMaintenance: false,
@@ -304,6 +304,7 @@ const ReviewForm = () => {
           <Form.Label>Department</Form.Label>
           <Form.Select {...register("department", { required: "Department is required" })}>
             <option value="Charente">Charente</option>
+            <option value="Correze">Correze</option>
             <option value="Creuse">Creuse</option>
             <option value="Haute Vienne">Haute Vienne</option>
             <option value="Indre">Indre</option>

@@ -2,13 +2,14 @@ import LocalReviews from "@/components/localReveiws/localReviews";
 import styles from "./creuse.module.css";
 import Reviews from "@/components/reviews/Reviews";
 import { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: 'Handyman & Gardening Services in Creuse (23) | Glenn The Handyman',
   description: 'Reliable handyman, gardening, hedge cutting, painting and holiday-home property maintenance across Creuse (Bessiness-Sur-Gartempe, Bellac, Le Dorat, Rancon).',
 }
 
-export default function HauteVienne() {
+export default function Creuse() {
   return (
     <main>
       <div className={`${styles.pageLayout} mx-auto`}>
@@ -49,7 +50,7 @@ export default function HauteVienne() {
             </div>
           </header>
 
-          <section id="services" className={styles.section}>
+          <section className={styles.section}>
             <div className={styles.container}>
               <h2>Handyman, Painting, Mowing & Gardening Services in Creuse</h2>
               <ul className={styles.list}>
@@ -75,7 +76,7 @@ export default function HauteVienne() {
             </div>
           </section>
 
-          <section id="holiday-home-care" className={styles.section}>
+          <section className={styles.section}>
             <div className={styles.container}>
               <h2>Holiday Home & Second-Property Care</h2>
               <p>
@@ -111,7 +112,7 @@ export default function HauteVienne() {
             </div>
           </section>
 
-          <section id="areas-covered" className={styles.section}>
+          <section className={styles.section}>
             <div className={styles.container}>
               <h2>Main Towns & Areas Covered in Creuse</h2>
               <p>
@@ -135,7 +136,7 @@ export default function HauteVienne() {
                 </li>
               </ul>
               <p>
-                <em>Also serving neighboring properties across the borders in <strong>Haute-Vienne (87)</strong> and <strong>Indre (36)</strong>.</em>
+                <em>Also serving neighboring properties across the borders in <strong><Link href="handyman-gardening-haute-vienne">Haute-Vienne (87)</Link></strong>, <strong><Link href="indre">Indre (36)</Link></strong> and <strong>Corrèze (19)</strong>.</em>
               </p>
             </div>
           </section>
