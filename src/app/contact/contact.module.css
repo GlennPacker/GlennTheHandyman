@@ -9,8 +9,8 @@
 
 .twoColumn {
   display: grid;
-  gap: 1rem;
-  grid-template-columns: auto auto;
+  gap: 4rem;
+  grid-template-columns: 1fr 190px;
 }
 
 .phone {
@@ -30,20 +30,8 @@
   margin-bottom: 2rem;
 }
 
-.layout {
+.contactDetailsGrid {
   display: grid;
-  gap: 1rem;
-  grid-template-areas:
-    "form"
-    "phone"
-    "email"
-    "social";
-}
-
-@media (min-width: 700px) {
-  .layout {
-    grid-template-areas:
-      "form form form"
-      "phone email social";
-  }
+  gap: 0.5rem;
+  grid-template-columns: auto 1fr;
 }
