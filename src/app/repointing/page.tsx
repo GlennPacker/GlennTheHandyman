@@ -5,7 +5,7 @@ import { Metadata } from "next";
 // import VideoComponent from "@/components/videoComponent/VideoComponent";
 import { headers } from 'next/headers';
 import Link from "next/link";
-
+import { jsonLd } from './json-ld';
 
 const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
   [
@@ -32,68 +32,115 @@ export default function Repointing() {
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={styles.contentLayout}>
           <div className={styles.layout}>
-            <section>
+            <section className={styles.repointingHero}>
               <h1>Stone & Lime Repointing</h1>
-
               <h2>Repointing Traditional Stone Walls</h2>
-
               <p>
-                I provide stone and lime repointing services for traditional stone walls and properties. Whether repointing an entire wall or carrying out smaller areas of repair, I aim for a neat finish that works with the existing stonework.
-              </p>
-
-              <p>
-                I also undertake stone wall repairs and patching, including damaged joints and areas where sections of pointing need attention.
+                I provide stone and lime repointing services for traditional stone walls and properties. Whether repointing an entire wall or carrying out smaller areas of repair, I aim for a neat, sympathetic finish that works with the existing stonework. I also undertake stone wall repairs and patching for damaged joints and worn sections.
               </p>
             </section>
 
-            <section>
-              <h2>Stone and Lime Repointing Services</h2>
-
-              <p>
-                I offer a range of repointing and stone wall repair services.
+            <section className={styles.repointingServices} aria-labelledby="services-heading">
+              <h2 id="services-heading">Stone and Lime Repointing Services</h2>
+              <p className={styles.sectionIntro}>
+                Practical repointing and stonework repair options tailored to the condition of your walls.
               </p>
 
-              <h3>Stone Wall Repointing</h3>
-              <p>
-                Repointing traditional stone walls, from individual sections to larger areas of stonework.
-              </p>
+              <div className={styles.servicesGrid}>
+                <article className={styles.serviceCard}>
+                  <h3>Stone Wall Repointing</h3>
+                  <p>
+                    Full or large-section repointing for traditional stone walls, renewing weathered mortar for a clean, durable, and consistent finish.
+                  </p>
+                </article>
 
-              <h3>Lime Repointing</h3>
-              <p>
-                Renewing existing joints using lime, with the appropriate materials selected for the stonework.
-              </p>
+                <article className={styles.serviceCard}>
+                  <h3>Lime Repointing</h3>
+                  <p>
+                    Sympathetic joint renewal using lime mortar selected to suit older stonework and blend naturally with the existing wall.
+                  </p>
+                </article>
 
-              <h3>Stone Wall Repairs</h3>
-              <p>
-                Repairing damaged areas of stonework, including holes, missing sections and localised damage.
-              </p>
+                <article className={styles.serviceCard}>
+                  <h3>Stone Wall Repairs</h3>
+                  <p>
+                    Restoring damaged areas of stonework, including holes, missing stones, and localized surface wear.
+                  </p>
+                </article>
 
-              <h3>Pointing Repairs and Patching</h3>
-              <p>
-                Smaller repairs to existing pointing, filling gaps and addressing areas that need attention without necessarily repointing the entire wall.
-              </p>
+                <article className={styles.serviceCard}>
+                  <h3>Pointing Repairs and Patching</h3>
+                  <p>
+                    Targeted repairs to failing joints and gaps—ideal when isolated areas need attention without repointing the entire wall.
+                  </p>
+                </article>
+              </div>
             </section>
 
-            <section className="repointing-contact">
-              <h2>Get in Touch About Repointing</h2>
-
+            <section className={styles.repointingCta} aria-labelledby="cta-heading">
+              <h2 id="cta-heading">Get in Touch About Repointing</h2>
               <p>
-                If you are looking for someone to carry out stone repointing or wall repairs, get in touch to discuss your requirements.
-              </p>
-
-              <p>
-                I can arrange to look at the work and provide a quote.
-              </p>
-
-              <p>
-                <Link href="/contact">Contact Me</Link>
+                If you are looking for someone to carry out stone repointing or wall repairs, get in touch to discuss your requirements. I can arrange to look at the work and provide a quote.
               </p>
               <p>
+                <Link href="/contact" className={styles.btnPrimary}>
+                  Contact Me
+                </Link>
+              </p>
+              <p className={styles.regulatoryNote}>
                 Service restrictions apply in France due to local regulations. Please contact me to discuss your specific requirements and to arrange a consultation.
               </p>
+            </section>
+
+            <section className={styles.repointingFaq} aria-labelledby="faq-heading">
+              <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+              <div className={styles.faqList}>
+                <details className={styles.faqItem} open>
+                  <summary>Do I need full repointing or just pointing repairs and patching?</summary>
+                  <p>
+                    If only certain joints are crumbling or worn, targeted pointing repairs and patching can address problem areas without repointing the entire wall. Full or larger-section repointing makes more sense when mortar across a wall or panel is widely deteriorated.
+                  </p>
+                </details>
+
+                <details className={styles.faqItem}>
+                  <summary>Why use lime for repointing traditional stone walls?</summary>
+                  <p>
+                    Lime is suited to traditional stonework because it works sympathetically with older stone and joints rather than creating a rigid, mismatched finish. Materials are chosen to fit the existing stonework.
+                  </p>
+                </details>
+
+                <details className={styles.faqItem}>
+                  <summary>Can you repair damaged stones and gaps as well as repointing?</summary>
+                  <p>
+                    Yes. Alongside repointing, damaged stonework—including holes, missing sections, and localized wear—can be repaired so the wall looks neat and cohesive.
+                  </p>
+                </details>
+
+                <details className={styles.faqItem}>
+                  <summary>Can you work on a property if I am not there in person?</summary>
+                  <p>
+                    Yes. As noted in client feedback, before-and-after photos can be shared so you can see progress even when you are away from the property.
+                  </p>
+                </details>
+
+                <details className={styles.faqItem}>
+                  <summary>How do I get started or ask about a specific wall?</summary>
+                  <p>
+                    Get in touch by phone, email, or the <Link href="/contact">contact page</Link> to discuss what you need done and arrange to look at the work and provide a quote.
+                  </p>
+                </details>
+              </div>
             </section>
           </div>
 
