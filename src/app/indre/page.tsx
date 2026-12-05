@@ -80,6 +80,9 @@ export default function Indre() {
               <p>
                 If you live abroad or elsewhere in France, a few months away can leave rural Indre lawns overgrown and gutters blocked. I arrange regular or pre-arrival visits across southern Indre—with photo updates while you are away—so your property is ready to enjoy the moment you arrive.
               </p>
+              <p>
+                <Link href="/secondHomePropertyMaintenance">Find out more about my second home property maintenance service</Link>, including how I can help look after your French property between visits.
+              </p>
               <figure className={styles.figure}>
                 <div className={styles.beforeAfterPair}>
                   <div className={styles.comparisonItem}>

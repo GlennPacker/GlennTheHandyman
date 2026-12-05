@@ -1,3 +1,4 @@
+import Link from "next/link";
 import styles from "./page.module.css";
 import { headers } from 'next/headers';
 
@@ -150,41 +151,56 @@ export default function Services() {
             <p>
               Assembly and installation of supplied kits for the home and garden, including sheds, summerhouses, gazebos, pergolas, porches and swimming pools. I can help with putting the components together and getting everything installed correctly.
             </p>
-            {!unavaialbleFrance && <>
-              <h4>Repointing and Stonework</h4>
-              <p>
-                Repairing and replacing worn or damaged mortar in stone walls, along with general masonry repairs and patching. I work on traditional stone properties using appropriate materials and techniques to suit the building.
-              </p>
-            </>
-            }
+            <p>
+              <Link href="/installations">Find out more about kit assembly and installation.</Link>
+            </p>
+
+            <h4>Repointing and Stonework</h4>
+            <p>
+              Repairing worn, loose or damaged mortar in traditional stone walls, along with localised masonry repairs and patching. I work with traditional stone properties, using suitable lime mortar and materials appropriate to the existing stonework.
+            </p>
+            <p>
+              <Link href="/repointing">Find out more about repointing and stonework.</Link>
+            </p>
+
             <h4>General Repairs and Home Improvements</h4>
             <p>
               From fixing damaged items and replacing fittings to tackling those jobs that have been waiting to get done, I undertake a variety of general repairs and improvements around the home.
             </p>
-            {!unavaialbleFrance && <>
-              <h4>Painting and Decorating</h4>
-              <p>
-                Interior painting of walls, ceilings and woodwork, including preparation, filling, sanding and painting. Whether you're refreshing a room or decorating a larger area, I can help with the work from preparation through to completion.
-              </p>
-            </>
-            }
-            <h4>Gutter Cleaning</h4>
+
+            <h4>Painting and Decorating</h4>
             <p>
-              Cleaning gutters and removing accumulated leaves, moss and other debris. Keeping gutters clear helps rainwater drain away properly and reduces the risk of blockages and overflowing.
+              Interior painting of walls, ceilings and woodwork, including preparation, filling, sanding and painting. Whether you're refreshing a room or decorating a larger area, I can help with the work from preparation through to completion.
             </p>
-            {!unavaialbleFrance && <>
-              <h4>Plasterboarding and Suspended Ceilings</h4>
-              <p>
-                Plasterboard installation for walls and ceilings, including suspended ceiling systems. Suitable for renovations, room improvements and converting existing spaces.
-              </p>
-            </>
-            }
-            <h4>
-              Gutters
-            </h4>
             <p>
-              From general maintenance to dealing with problems with gutters and drainage, I can help keep your guttering in good working order.
+              <Link href="/painting">Find out more about painting and decorating.</Link>
             </p>
+
+            <h4>Gutter Cleaning, Repairs</h4>
+            <p>
+              Cleaning gutters and removing accumulated leaves, moss and other debris, as well as dealing with leaking joints, damaged sections and general guttering repairs.
+            </p>
+            <p>
+              <Link href="/gutters">Find out more about gutter cleaning, repairs and installation.</Link>
+            </p>
+
+            <h4>Plasterboarding and Suspended Ceilings</h4>
+            <p>
+              Plasterboard installation for walls and ceilings, including suspended ceiling systems. Suitable for renovations, room improvements and converting existing spaces.
+            </p>
+
+
+            <h2>Need Help With a Job Around Your Property?</h2>
+
+            <p>
+              If you have a repair, improvement or installation project in mind, get in touch and tell me what you need done. I'm happy to discuss the work and arrange a visit where necessary to assess the job.
+            </p>
+
+            <p>
+              <Link href="/contact">Contact Glenn The Handyman to discuss your requirements or request a quote.</Link>
+            </p>
+
+
           </div>
         </div>
       </div>
