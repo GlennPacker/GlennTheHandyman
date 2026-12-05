@@ -4,6 +4,7 @@ import Reviews from "@/components/reviews/Reviews";
 import { Metadata } from "next";
 // import VideoComponent from "@/components/videoComponent/VideoComponent";
 import { headers } from 'next/headers';
+import Link from "next/link";
 
 
 const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
@@ -20,7 +21,7 @@ const beforeAndAfters = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => (
 ))
 
 export const metadata: Metadata = {
-  title: 'Repointing Services in France | Glenn The Handyman',
+  title: 'Stone & Lime Repointing | Glenn The Handyman',
   description: 'Professional repointing services, including stone and lime repointing.',
 }
 
@@ -34,78 +35,66 @@ export default function Repointing() {
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={styles.contentLayout}>
           <div className={styles.layout}>
-            <div className={styles.videoParaLayout}>
-              <div>
-                <h1>
-                  Repointing
-                </h1>
-                <h3>
-                  Revitalize Your Stonework with My Repointing
-                </h3>
-                <p>
-                  At Glenn The Handyman, I provide top-notch stone and lime repointing services. As your go-to local professional, I am dedicated to ensuring your stonework is both beautiful and durable with a commitment to quality craftsmanship.
-                </p>
+            <section>
+              <h1>Stone & Lime Repointing</h1>
 
-                <h3>What is Repointing?</h3>
-                <p>
-                  Repointing is the process of renewing the external part of lime mortar joints in stone masonry construction. Over time, weather conditions, age, and environmental factors can cause the lime mortar between stones to deteriorate. Repointing helps restore the integrity and appearance of your stonework, preventing further damage and enhancing the overall look of your property.
-                </p>
-                <br />
+              <h2>Repointing Traditional Stone Walls</h2>
 
-              </div>
-              {/* <div className={styles.videoContainer}>
-                <VideoComponent
-                  width="275x"
-                  height="400px"
-                  video="1T4961ipooY"
-                />
-              </div> */}
-            </div>
+              <p>
+                I provide stone and lime repointing services for traditional stone walls and properties. Whether repointing an entire wall or carrying out smaller areas of repair, I aim for a neat finish that works with the existing stonework.
+              </p>
 
-            <h3>My Stone and Lime Repointing Services</h3>
-            <p>
-              At Glenn The Handyman, I offer comprehensive stone and lime repointing services tailored to meet your specific needs:
-            </p>
-            <ul>
-              <li>
-                <strong>Stonework Inspection: </strong>
-                I thoroughly inspect your stonework to assess the extent of the damage and identify areas that need repointing or patching.
-              </li>
-              <li>
-                <strong>Precision Repointing: </strong>
-                Using specialised tools and techniques, I remove the old, damaged lime mortar and replace it with fresh, durable lime mortar.
-              </li>
-              <li>
-                <strong>Wall Repair and Patching: </strong>
-                I repair and patch damaged stone walls to restore their structural integrity and aesthetic appeal, addressing cracks, holes, or missing pieces of stone.
-              </li>
-              <li>
-                <strong>Clean-Up and Finish: </strong>
-                I clean the stone surfaces and ensure all joints are neatly finished, leaving your property looking pristine.
-              </li>
-            </ul>
+              <p>
+                I also undertake stone wall repairs and patching, including damaged joints and areas where sections of pointing need attention.
+              </p>
+            </section>
 
-            <h3>
-              Why Choose Glenn The Handyman?
-            </h3>
+            <section>
+              <h2>Stone and Lime Repointing Services</h2>
 
-            <ul>
-              <li>
-                <strong>Experienced Craftsman: </strong>
-                As a skilled professional in stone masonry, repointing, and wall repair, I bring a personal touch to every project.
-              </li>
-              <li>
-                <strong>Quality Materials: </strong>
-                I use only the highest quality lime mortar to ensure long-lasting results.
-              </li>
-              <li>
-                <strong>Customer Satisfaction: </strong>
-                Your satisfaction is my priority. I work closely with you to meet your expectations and deliver exceptional results.
-              </li>
-            </ul>
-            <p>
-              Service restrictions apply in France due to local regulations. Please contact me to discuss your specific requirements and to arrange a consultation.
-            </p>
+              <p>
+                I offer a range of repointing and stone wall repair services.
+              </p>
+
+              <h3>Stone Wall Repointing</h3>
+              <p>
+                Repointing traditional stone walls, from individual sections to larger areas of stonework.
+              </p>
+
+              <h3>Lime Repointing</h3>
+              <p>
+                Renewing existing joints using lime, with the appropriate materials selected for the stonework.
+              </p>
+
+              <h3>Stone Wall Repairs</h3>
+              <p>
+                Repairing damaged areas of stonework, including holes, missing sections and localised damage.
+              </p>
+
+              <h3>Pointing Repairs and Patching</h3>
+              <p>
+                Smaller repairs to existing pointing, filling gaps and addressing areas that need attention without necessarily repointing the entire wall.
+              </p>
+            </section>
+
+            <section className="repointing-contact">
+              <h2>Get in Touch About Repointing</h2>
+
+              <p>
+                If you are looking for someone to carry out stone repointing or wall repairs, get in touch to discuss your requirements.
+              </p>
+
+              <p>
+                I can arrange to look at the work and provide a quote.
+              </p>
+
+              <p>
+                <Link href="/contact">Contact Me</Link>
+              </p>
+              <p>
+                Service restrictions apply in France due to local regulations. Please contact me to discuss your specific requirements and to arrange a consultation.
+              </p>
+            </section>
           </div>
 
           <div className={styles.beforeAndAfterGrid}>
