@@ -42,15 +42,15 @@ export default function Home() {
           </div>
           <ul>
             <li>
-              <strong>Gardening </strong>
+              <strong><Link href="gardening">Gardening</Link> </strong>
               Help keep your garden tidy and manageable with mowing, hedge cutting, strimming, pruning and general garden maintenance.
             </li>
             <li>
-              <strong>Repointing </strong>
+              <strong><Link href="repointing">Repointing</Link> </strong>
               Preserve the integrity of your stone or brickwork with my repointing services. I will remove deteriorating mortar and replace it with fresh mortar to strengthen and protect your masonry.
             </li>
             <li>
-              <strong>Pressure Washing </strong>
+              <strong><Link href="pressure-wash">Pressure Washing</Link> </strong>
               Pressure washing patios, paths, driveways and other suitable outdoor surfaces to remove accumulated dirt, moss and grime.
             </li>
             <li>
@@ -62,19 +62,19 @@ export default function Home() {
               From small repairs and maintenance jobs to larger home improvements, I can help you get those unfinished jobs around your property sorted.
             </li>
             <li>
-              <strong>Gutters </strong>
+              <strong><Link href="gutters">Gutters</Link> </strong>
               Keep your gutters clear and flowing smoothly with my gutter cleaning services. I'll remove leaves, debris, and other obstructions to prevent water damage and keep your home protected.
             </li>
             <li>
-              <strong>Land clearance </strong>
+              <strong><Link href="strimming">Land clearance</Link> </strong>
               I can help bring overgrown gardens back under control, clearing unwanted vegetation, tackling heavy undergrowth and making outdoor spaces manageable again.
             </li>
             <li>
-              <strong>Hedge cutting </strong>
+              <strong><Link href="hedge-cutting">Hedge cutting</Link> </strong>
               Hedge cutting and trimming, from routine maintenance to bringing overgrown hedges back into shape.
             </li>
             <li>
-              <strong>Kit installations </strong>
+              <strong><Link href="installations">Kit installations</Link> </strong>
               I can assemble and install a range of garden and outdoor kits, including sheds, summerhouses, gazebos, pergolas and swimming pools.
             </li>
             <li>
