@@ -7,6 +7,7 @@ import Navigation from "@/components/nav/Nav";
 import Footer from "@/components/footer/Footer";
 import styles from './layout.module.css';
 import { jsonLd } from './json-ld';
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({
   children,
@@ -28,6 +29,7 @@ export default function RootLayout({
         <div className={styles.spacer}>&nbsp;</div>
         <Footer />
         <BootstrapClient />
+        <Analytics />
       </body>
     </html>
   );
