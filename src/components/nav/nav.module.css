@@ -6,3 +6,25 @@
 .navbarText {
   color: white;
 }
+
+.navbarImage {
+  top: 3px;
+  border: 2px solid white;  
+  /* background-color: white; */
+  border-radius: 50%;
+  position: absolute;
+}
+
+@media (max-width: 400px) {
+  .navbarImage {
+    display: none;
+  }
+
+  .logoText{
+    margin-left: 0;
+  }
+}
+
+.logoText{
+  margin-left: 75px;
+}

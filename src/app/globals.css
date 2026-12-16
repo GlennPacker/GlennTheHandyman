@@ -60,3 +60,7 @@ h4 {
 .pr-2 {
   padding-right: 1rem;
 }
+ 
+.navbar .container {
+  max-width: inherit;
+}

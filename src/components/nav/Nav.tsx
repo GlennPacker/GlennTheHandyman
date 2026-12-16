@@ -46,7 +46,8 @@ function Navigation() {
           href="/"
           className={styles.navbarText}
         >
-          Glenn The Handyman
+          <img className={styles.navbarImage} src="/logo.png" alt="Glenn The Handyman" height="65px" />
+          <div className={styles.logoText}>Glenn The Handyman</div>
         </NavbarBrand>
         <NavbarToggle
           className={styles.navbarButton}
