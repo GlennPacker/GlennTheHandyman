@@ -1,6 +1,6 @@
 .navbar,
 .navbar-default {
-  background-image: linear-gradient(to bottom, green 0, green 100%) !important;
+  background-image: linear-gradient(to bottom, #09B564 0, #09B564 100%) !important;
 }
 
 .navbarText {
